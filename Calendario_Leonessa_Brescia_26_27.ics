@@ -105,11 +105,11 @@ DESCRIPTION:Giornata 10 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:39d26bd9-312c-48d6-b594-8c698fd6cc72@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261128T203000
 DTEND;TZID=Europe/Rome:20261128T223000
-SUMMARY:A2A Leonessa Brescia - Adamant Ferrara
+SUMMARY:A2A Leonessa Brescia - Adamant Ferrara (72–62)
 LOCATION:PalaLeonessa A2A
 DESCRIPTION:Giornata 11 - Serie B Nazionale 2026/27
 END:VEVENT
