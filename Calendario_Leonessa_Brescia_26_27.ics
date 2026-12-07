@@ -115,11 +115,11 @@ DESCRIPTION:Giornata 11 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e8f9b0-93cb-4231-8956-02ddd4d432c2@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261206T173000
 DTEND;TZID=Europe/Rome:20261206T193000
-SUMMARY:Infodrive Capo d'Orlando - A2A Leonessa Brescia
+SUMMARY:Infodrive Capo d'Orlando - A2A Leonessa Brescia (81–74)
 LOCATION:Infodrive Arena
 DESCRIPTION:Giornata 12 - Serie B Nazionale 2026/27
 END:VEVENT
