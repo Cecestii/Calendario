@@ -121,7 +121,7 @@ DTSTART;TZID=Europe/Rome:20261206T173000
 DTEND;TZID=Europe/Rome:20261206T193000
 SUMMARY:Infodrive Capo d'Orlando - A2A Leonessa Brescia (81–74)
 LOCATION:Infodrive Arena
-DESCRIPTION:Giornata 12 - Serie B Nazionale 2026/27
+DESCRIPTION:Giornata 12 - Serie B Nazionale 2026/27\nCronaca: https://www.leonessa-brescia.it/news/report-capo-dorlando-brescia-serie-b-nazionale-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:eaa4acb8-4861-497f-b71a-f9b308c9fff7@leonessabrescia.it
