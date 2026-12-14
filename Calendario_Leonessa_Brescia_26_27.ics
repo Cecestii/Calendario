@@ -125,11 +125,11 @@ DESCRIPTION:Giornata 12 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:eaa4acb8-4861-497f-b71a-f9b308c9fff7@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261213T180000
 DTEND;TZID=Europe/Rome:20261213T200000
-SUMMARY:A2A Leonessa Brescia - Paffoni Fulgor Basket Omegna
+SUMMARY:A2A Leonessa Brescia - Paffoni Fulgor Basket Omegna (87–74)
 LOCATION:PalaLeonessa A2A
 DESCRIPTION:Giornata 13 - Serie B Nazionale 2026/27
 END:VEVENT
