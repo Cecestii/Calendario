@@ -131,7 +131,7 @@ DTSTART;TZID=Europe/Rome:20261213T180000
 DTEND;TZID=Europe/Rome:20261213T200000
 SUMMARY:A2A Leonessa Brescia - Paffoni Fulgor Basket Omegna (87–74)
 LOCATION:PalaLeonessa A2A
-DESCRIPTION:Giornata 13 - Serie B Nazionale 2026/27
+DESCRIPTION:Giornata 13 - Serie B Nazionale 2026/27\nCronaca: https://www.leonessa-brescia.it/news/report-brescia-omegna-serie-b-nazionale-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e1688ec-d632-4320-bf40-2384b4a662f6@leonessabrescia.it
