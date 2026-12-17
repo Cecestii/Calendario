@@ -135,11 +135,11 @@ DESCRIPTION:Giornata 13 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:4e1688ec-d632-4320-bf40-2384b4a662f6@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
-SUMMARY:TAV Treviglio Brianza Basket - A2A Leonessa Brescia
+SUMMARY:TAV Treviglio Brianza Basket - A2A Leonessa Brescia (90–77)
 LOCATION:PalaFacchetti - Treviglio
 DESCRIPTION:Giornata 14 - Serie B Nazionale 2026/27
 END:VEVENT
