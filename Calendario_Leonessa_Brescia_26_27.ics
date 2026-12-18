@@ -141,7 +141,7 @@ DTSTART;TZID=Europe/Rome:20261216T203000
 DTEND;TZID=Europe/Rome:20261216T223000
 SUMMARY:TAV Treviglio Brianza Basket - A2A Leonessa Brescia (90–77)
 LOCATION:PalaFacchetti - Treviglio
-DESCRIPTION:Giornata 14 - Serie B Nazionale 2026/27
+DESCRIPTION:Giornata 14 - Serie B Nazionale 2026/27\nCronaca: https://www.leonessa-brescia.it/news/report-treviglio-brescia-serie-b-nazionale-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:77c6d35d-6280-4184-971e-99bac4d33252@leonessabrescia.it
