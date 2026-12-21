@@ -145,11 +145,11 @@ DESCRIPTION:Giornata 14 - Serie B Nazionale 2026/27\nCronaca: https://www.leones
 END:VEVENT
 BEGIN:VEVENT
 UID:77c6d35d-6280-4184-971e-99bac4d33252@leonessabrescia.it
-SEQUENCE:0
+SEQUENCE:1
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
-SUMMARY:A2A Leonessa Brescia - LuxArm Lumezzane
+SUMMARY:A2A Leonessa Brescia - LuxArm Lumezzane (61–66)
 LOCATION:PalaLeonessa A2A
 DESCRIPTION:Giornata 15 - Serie B Nazionale 2026/27
 END:VEVENT
