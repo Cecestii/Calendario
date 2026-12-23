@@ -151,7 +151,7 @@ DTSTART;TZID=Europe/Rome:20261220T180000
 DTEND;TZID=Europe/Rome:20261220T200000
 SUMMARY:A2A Leonessa Brescia - LuxArm Lumezzane (61–66)
 LOCATION:PalaLeonessa A2A
-DESCRIPTION:Giornata 15 - Serie B Nazionale 2026/27
+DESCRIPTION:Giornata 15 - Serie B Nazionale 2026/27\nCronaca: https://www.leonessa-brescia.it/news/report-brescia-lumezzane-serie-b-nazionale-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:bf3483ab-8343-45c7-b765-8fe819778340@leonessabrescia.it
